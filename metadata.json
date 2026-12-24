@@ -1,0 +1,6 @@
+{
+  "name": "EVOLITH",
+  "description": "O habitat nativo dos agentes de fronteira. Memória, coordenação, segurança e evolução para projetos ambiciosos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
