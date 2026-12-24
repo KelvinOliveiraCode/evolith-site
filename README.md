@@ -26,7 +26,6 @@ npm run dev
 | Espectro de modelos | Controle deslizante que mostra como o Evolith trata dos maiores modelos aos menores e abertos. |
 | Nativo no núcleo, aberto nas bordas | Diagrama do que já vem embutido e de como ele se liga às ferramentas que a pessoa já usa. |
 | Pilares | Memória, coordenação, segurança e evolução, cada um com diagrama próprio em estratos. |
-| Nota de desenvolvimento | Menção ao desenvolvimento em Rust e à versão experimental em Blood em paralelo. |
 | Perguntas frequentes | Quatro respostas diretas nos dois idiomas. |
 | Fechamento | Convite final, assinatura do autor e contatos clicáveis. |
 

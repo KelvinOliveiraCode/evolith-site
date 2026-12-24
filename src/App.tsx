@@ -1,7 +1,6 @@
 import {useEffect, useState} from 'react';
 import {ClosingFooter} from './components/ClosingFooter';
 import {CoreEdgesSection} from './components/CoreEdgesSection';
-import {DevelopmentNote} from './components/DevelopmentNote';
 import {DomainsSection} from './components/DomainsSection';
 import {FaqSection} from './components/FaqSection';
 import {Header} from './components/Header';
@@ -75,7 +74,6 @@ export default function App() {
         <ModelSpectrumSection copy={copy} reducedMotion={reducedMotion} />
         <CoreEdgesSection copy={copy} reducedMotion={reducedMotion} />
         <PillarsSection copy={copy} />
-        <DevelopmentNote copy={copy} />
         <FaqSection copy={copy} />
         <ClosingFooter copy={copy} isDark={isDark} reducedMotion={reducedMotion} />
       </main>

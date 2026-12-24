@@ -110,14 +110,6 @@ test('PT and EN share exact structural parity for collections', () => {
 });
 
 test('required key statements are present verbatim', () => {
-  assert.equal(
-    SITE_COPY.pt.development.text,
-    'O Evolith está sendo escrito em Rust. Em paralelo, uma versão experimental em Blood testa até onde esse desenho pode ir.'
-  );
-  assert.equal(
-    SITE_COPY.en.development.text,
-    'Evolith is being built in Rust. Alongside it, an experimental track in Blood tests how far a dedicated runtime can stretch.'
-  );
   assert.equal(SITE_COPY.pt.closing.signature, 'Evolua a harness.');
   assert.equal(SITE_COPY.en.closing.signature, 'Evolve the harness.');
   assert.equal(SITE_COPY.pt.footer.credit, 'Criado por Kelvin Oliveira');

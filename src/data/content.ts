@@ -75,9 +75,6 @@ export interface SiteCopy {
   pillars: {
     items: PillarItem[];
   };
-  development: {
-    text: string;
-  };
   faq: {
     title: string;
     items: FaqItem[];
@@ -250,9 +247,6 @@ export const SITE_COPY: Record<Locale, SiteCopy> = {
           alt: 'Diagrama de anéis concêntricos ao redor do símbolo oficial do Evolith.',
         },
       ],
-    },
-    development: {
-      text: 'O Evolith está sendo escrito em Rust. Em paralelo, uma versão experimental em Blood testa até onde esse desenho pode ir.',
     },
     faq: {
       title: 'Perguntas frequentes',
@@ -434,9 +428,6 @@ export const SITE_COPY: Record<Locale, SiteCopy> = {
           alt: 'Diagram of concentric rings around the official Evolith symbol.',
         },
       ],
-    },
-    development: {
-      text: 'Evolith is being built in Rust. Alongside it, an experimental track in Blood tests how far a dedicated runtime can stretch.',
     },
     faq: {
       title: 'Frequently asked questions',

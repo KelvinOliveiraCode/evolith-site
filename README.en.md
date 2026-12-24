@@ -26,7 +26,6 @@ npm run dev
 | Model spectrum | A slider showing how Evolith treats everything from the largest models to smaller and open ones. |
 | Native at the core, open at the edges | A diagram of what comes built in and how it connects to the tools people already use. |
 | Pillars | Memory, coordination, safety and evolution, each with its own strata diagram. |
-| Development note | A mention of the Rust development and the experimental Blood version in parallel. |
 | FAQ | Four direct answers in both languages. |
 | Closing | Final invitation, author credit and clickable contacts. |
 
